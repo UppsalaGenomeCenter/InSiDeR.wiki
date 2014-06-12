@@ -30,7 +30,7 @@
 ## Example run
 To try InSiDeR, download the InSiDeR perl code
 
-   git clone https://github.com/UppsalaGenomeCenter/InSiDeR.git
+   `git clone https://github.com/UppsalaGenomeCenter/InSiDeR.git`
 
 and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
 
