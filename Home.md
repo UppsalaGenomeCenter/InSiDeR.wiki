@@ -30,7 +30,7 @@
 ## InSiDeR -- example run
 To try InSiDeR, download the InSiDeR code and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
 
-Execute the following command:
+Execute the following command:\<br>
 `./insider.pl -i example.sam -o out.txt`
 
 The SAM file contains reads from a mouse neural stem cell line infected with RCAS-GFP control viruses ([Swartling et al.,2012](http://www.ncbi.nlm.nih.gov/pubmed/22624711)). Sequencing libraries were prepared by hybridization capture targeting the RCAS-GFP integration sites. The libraries were sequenced on an Ion Torrent PGM system (400bp read lengths). Reads were aligned to the mouse reference sequence (mm9) using the T-Map algorithm. 
