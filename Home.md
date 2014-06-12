@@ -31,8 +31,6 @@ Welcome to the InSiDeR wiki!
     --silent Do not print status to stdout.`
 
 
-Parameters:
-
 ## InSiDeR example
 
 `./insider.pl -i example.sam -o out.txt`
