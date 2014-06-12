@@ -1,4 +1,4 @@
-## InSiDeR -- usage and parameters
+## Usage and parameters
 
 ![parameters explained](https://github.com/UppsalaGenomeCenter/InSiDeR/raw/master/wiki/insider_wiki_s.jpg)
 
@@ -27,7 +27,7 @@
     --silent Do not print status to stdout.
 
 
-## InSiDeR -- example run
+## Example run
 To try InSiDeR, download the InSiDeR code and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
 
 Execute the following command:
@@ -37,7 +37,7 @@ Execute the following command:
 
 The SAM file contains reads from a mouse neural stem cell line infected with RCAS-GFP control viruses ([Swartling et al.,2012](http://www.ncbi.nlm.nih.gov/pubmed/22624711)). Sequencing libraries were prepared by hybridization capture targeting the RCAS-GFP integration sites. The libraries were sequenced on an Ion Torrent PGM system (400bp read lengths). Reads were aligned to the mouse reference sequence (mm9) using the T-Map algorithm. 
 
-## InSiDeR -- output format
+## Output format
 InSiDeR reports the genomic coordinates for insertion sites. Below are the results from the example run: 
 
 ` chr13   41598641        41598649        101     83`
