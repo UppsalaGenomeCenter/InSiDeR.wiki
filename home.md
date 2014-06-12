@@ -30,7 +30,7 @@
 ## Example run
 To try InSiDeR, download the InSiDeR perl code and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
 
-Execute the following command:
+Unpack the example file and execute the following command:
 
 
     ./insider.pl -i example.sam -o out.txt
