@@ -6,17 +6,11 @@ Welcome to the InSiDeR wiki!
 
 Usage: ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent
 
-Required parameters:
-_-i _     InSiDeR input file (SAM format).
-
+Parameters:
+-i      InSiDeR input file (SAM format).
 -o      Output file for InSiDeR results.
-
-    [OPTIONAL]
-    -offset Offest between left-end and right-end soft clipped alignments in
-            host genome, used when searching for insertion sites (default
-            10).
-
-    -minp   Minimum number of soft clipped reads starting at the exact same
+-offset Offest between left-end and right-end soft clipped alignments in host genome, used when searching for insertion sites (default 10).
+-minp   Minimum number of soft clipped reads starting at the exact same
             position in the insertion site peak. This number of reads is
             required for both the left-end and right-end alignments.
             (default=3).
