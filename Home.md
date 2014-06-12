@@ -5,7 +5,7 @@ Welcome to the InSiDeR wiki!
 ![parameters explained](https://github.com/UppsalaGenomeCenter/InSiDeR/raw/master/wiki/insider_wiki_s.jpg)
 
 `Usage:
-    ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent
+    ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent`
 
 Options:
     [REQUIRED]
@@ -30,9 +30,7 @@ Options:
     -minc   Minimum number of soft clipped bases required for a read to be
             considered in the InSiDeR analysis (default=20).
 
-    --silent Do not print status to stdout.
-`
-
+    --silent Do not print status to stdout.`
 
 
 Parameters:
