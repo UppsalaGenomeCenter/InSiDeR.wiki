@@ -42,6 +42,7 @@ InSiDeR reports the genomic coordinates for insertion sites. Below are the resul
 
 
 > chr13   41598641        41598649        101     83
+
 > chr15   64142107        64142112        4       6
 
 
