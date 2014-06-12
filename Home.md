@@ -7,13 +7,11 @@ Welcome to the InSiDeR wiki!
 `Usage:
     ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent`
 
-Options:
-    [REQUIRED]
+`Options:
     -i      InSiDeR input file (SAM format).
 
     -o      Output file for InSiDeR results.
 
-    [OPTIONAL]
     -offset Offest between left-end and right-end soft clipped alignments in
             host genome, used when searching for insertion sites (default
             10).
