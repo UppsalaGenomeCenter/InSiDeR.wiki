@@ -39,6 +39,7 @@ The SAM file contains reads from a mouse neural stem cell line infected with RCA
 InSiDeR reports the genomic coordinates for insertion sites. Below are the results from the example run: 
 
 `chr13   41598641        41598649        101     83`
+
 `chr15   64142107        64142112        4       6`
 
 Each row corresponds to a predicted integration event. 
