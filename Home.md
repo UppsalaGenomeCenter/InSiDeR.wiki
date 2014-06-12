@@ -27,7 +27,7 @@
     --silent Do not print status to stdout.
 
 
-## InSiDeR example
+## InSiDeR -- example run
 To try InSiDeR, download the InSiDeR code and the example SAM file and execute the following command:
 
 `./insider.pl -i example.sam -o out.txt`
