@@ -28,5 +28,8 @@
 
 
 ## InSiDeR example
+To try InSiDeR, download the InSiDeR code and the example SAM file and execute the following command:
 
 `./insider.pl -i example.sam -o out.txt`
+
+The SAM file contains reads from a mouse neural stem cell line infected with RCAS-GFP control viruses (Swartling, et al. 2012). 
