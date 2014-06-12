@@ -7,7 +7,8 @@ Welcome to the InSiDeR wiki!
 ### Usage:
     `./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent`
 
-### Parameters:`   -i      InSiDeR input file (SAM format).
+### Parameters:
+    `-i      InSiDeR input file (SAM format).
 
     -o      Output file for InSiDeR results.
 
