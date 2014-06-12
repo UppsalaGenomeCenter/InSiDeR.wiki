@@ -43,4 +43,8 @@ InSiDeR reports the genomic coordinates for insertion sites.
 chr13	41598641	41598649	101	83
 chr15	64142107	64142112	4	6
 
-Each row corresponds to a predicted integration event. Columns 1,2 and 3 contains the range where in the prediction integration was detected. Columns 4 and 5 contains information on the number of left-end and right-end alignments for the integration event.  
+Each row corresponds to a predicted integration event. Columns 1,2 and 3 contains the range where in the prediction integration was detected. Columns 4 and 5 contains information on the number of left-end and right-end alignments for the integration event.
+
+
+chr13	41598641	41598649	101	83
+chr15	64142107	64142112	4	6
