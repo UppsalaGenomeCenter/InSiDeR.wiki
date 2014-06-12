@@ -4,11 +4,11 @@ Welcome to the InSiDeR wiki!
 
 ![parameters explained](https://github.com/UppsalaGenomeCenter/InSiDeR/raw/master/wiki/insider_wiki_s.jpg)
 
-`Usage:
-    ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent`
+Usage:
+    `./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent`
 
-`Options:
-    -i      InSiDeR input file (SAM format).`
+Parameters:
+`   -i      InSiDeR input file (SAM format).`
 
     -o      Output file for InSiDeR results.
 
