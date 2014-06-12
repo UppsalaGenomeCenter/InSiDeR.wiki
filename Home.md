@@ -38,12 +38,6 @@ The SAM file contains reads from a mouse neural stem cell line infected with RCA
 ## InSiDeR -- output format
 InSiDeR reports the genomic coordinates for insertion sites. Below are the results from the example run: 
 
-`[ameur@milou-b insider]$ cat out.txt 
-chr13	41598641	41598649	101	83
-chr15	64142107	64142112	4	6
-[ameur@milou-b insider]$ `
-
-
 `chr13   41598641        41598649        101     83`
 
 `chr15   64142107        64142112        4       6`
