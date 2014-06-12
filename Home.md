@@ -9,7 +9,7 @@ Usage:
 
 Parameters:
 `   
-    -i      InSiDeR input file (SAM format).
+    i      InSiDeR input file (SAM format).
 
     -o      Output file for InSiDeR results.
 
