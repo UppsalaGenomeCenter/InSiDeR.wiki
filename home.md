@@ -1,4 +1,4 @@
-## InSiDeR -- Usage and parameters
+## Insider -- Usage and parameters
 
 ![parameters explained](https://github.com/UppsalaGenomeCenter/InSiDeR/raw/master/wiki/insider_wiki_s.jpg)
 
@@ -6,9 +6,9 @@
     ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent
 
 ### Parameters:
-    -i      InSiDeR input file (SAM format).
+    -i      Insider input file (SAM format).
 
-    -o      Output file for InSiDeR results.
+    -o      Output file for Insider results.
 
     -offset Offest between left-end and right-end soft clipped alignments in
             host genome, used when searching for insertion sites (default=10).
@@ -28,7 +28,7 @@
 
 
 ### Example run
-To try InSiDeR, download the InSiDeR perl code
+To try Insider, download the Insider perl code
 
    `git clone https://github.com/UppsalaGenomeCenter/InSiDeR.git`
 
@@ -42,7 +42,7 @@ Unpack the example file and execute the following command:
 The example SAM file contains reads from a mouse neural stem cell line infected with RCAS-GFP control viruses ([Swartling et al.,2012](http://www.ncbi.nlm.nih.gov/pubmed/22624711)). Sequencing libraries were prepared by hybridization capture targeting the RCAS-GFP integration sites. The libraries were sequenced on an Ion Torrent PGM system (400bp read lengths). Reads were aligned to the mouse reference sequence (mm9) using the T-Map algorithm. 
 
 ### Output format
-InSiDeR reports the genomic coordinates for insertion sites.
+Insider reports the genomic coordinates for insertion sites.
 
 ```
 chr13	41598641	41598649	101	83
