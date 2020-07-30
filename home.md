@@ -1,6 +1,6 @@
 ## Insider -- Usage and parameters
 
-![parameters explained](https://github.com/UppsalaGenomeCenter/InSiDeR/raw/master/wiki/insider_wiki_s.jpg)
+![parameters explained](https://github.com/UppsalaGenomeCenter/insider/raw/master/wiki/insider_wiki_s.jpg)
 
 ### Usage:
     ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent
@@ -22,7 +22,7 @@
             and right-end alignments into account (default=10).
 
     -minc   Minimum number of soft clipped bases required for a read to be
-            considered in the InSiDeR analysis (default=20).
+            considered in the Insider analysis (default=20).
 
     --silent Do not print status to stdout.
 
@@ -30,7 +30,7 @@
 ### Example run
 To try Insider, download the Insider perl code
 
-   `git clone https://github.com/UppsalaGenomeCenter/InSiDeR.git`
+   `git clone https://github.com/UppsalaGenomeCenter/insider.git`
 
 and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
 
