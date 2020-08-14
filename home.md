@@ -48,10 +48,10 @@ chr22	11215498	11215498	7<br>
 chr22	16937226	16937226	20<br>
 chr22	45689924	45689924	5<br>
 chr22	45794862	45794862	51<br>
-chr22	16937206	16937206	5
-chr22	47094773	47094773	8
+chr22	16937206	16937206	5<br>
+chr22	47094773	47094773	8<br>
 
-The three first columns 
+The three first result columns display the chromosome, start and end positions for the Cas9 cleavage site (hg38 coordinates). The fourth column displays the number of reads in support of a Cas9 cleavage site. The coordinate chr22:45794862 corresponds to the on-target site for ATXN10 and all other coordinates are potential off-target sites on chr22. 
 
 
 
