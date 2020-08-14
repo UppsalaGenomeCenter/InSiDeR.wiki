@@ -3,14 +3,17 @@
 ![parameters explained](https://github.com/UppsalaGenomeCenter/insider/raw/master/wiki/insider_wiki_s.jpg)
 
 ### Usage:
-    ./insider.pl [options] --help -i -o -offset -minp -mins -minc --silent
+    ./insider.pl [options] --help -i -o -ots -offset -minp -mins -minc --silent
 
 ### Parameters:
     -i      Insider input file (SAM format).
 
     -o      Output file for Insider results.
 
-    -offset Offest between left-end and right-end soft clipped alignments in
+    -ots    Set this flag for analysis of CRISPR-Cas9 cleavage sites in 
+            off-target sequencing (OTS) data.
+
+    -offset Offset between left-end and right-end soft clipped alignments in
             host genome, used when searching for insertion sites (default=10).
 
     -minp   Minimum number of soft clipped reads starting at the exact same
@@ -27,8 +30,9 @@
     --silent Do not print status to stdout.
 
 
-### Example run
-To try Insider, download the Insider perl code
+### Insider usage example: detection of CRISPR-Cas9 off-target sites in Nano-OTS sequencing data from [this study](https://doi.org/10.1101/2020.02.09.940486).
+ 
+First, download the Insider perl code using the following command:
 
    `git clone https://github.com/UppsalaGenomeCenter/insider.git`
 
