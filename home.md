@@ -32,7 +32,7 @@
 
 ### Insider usage example: Cas9 cleavage site detection
  
-In this example, we will use Insider for detection of CRISPR-Cas9 off-target sites in the human genome. The data was generated using the Nano-OTS protocol presented in [this study](https://doi.org/10.1101/2020.02.09.940486).
+In this example, we will use Insider for detection of CRISPR-Cas9 off-target sites in the human genome. The data was generated using the Nano-OTS protocol presented in [this study](https://doi.org/10.1101/2020.02.09.940486). The nanopore reads were aligned to the human reference genome (GRCh38) using [Minimap2](https://academic.oup.com/bioinformatics/article/34/18/3094/4994778).
  
 First, download the Insider git repository using the following command:
 
@@ -54,7 +54,7 @@ chr22	45794862	45794862	51<br>
 chr22	16937206	16937206	5<br>
 chr22	47094773	47094773	8<br>
 
-The three first result columns display the chromosome, start and end positions for the Cas9 cleavage site (hg38 coordinates). The fourth column displays the number of reads in support of a Cas9 cleavage site. The coordinate chr22:45794862 corresponds to the on-target site for ATXN10 and all other coordinates are potential off-target sites. 
+The three first result columns display the chromosome, start and end positions for the Cas9 cleavage site (GRCh38 coordinates). The fourth column displays the number of reads in support of a Cas9 cleavage site. The coordinate chr22:45794862 corresponds to the on-target site for ATXN10 and all other coordinates are potential off-target sites. 
 
 
 
