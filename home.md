@@ -30,29 +30,29 @@
     --silent Do not print status to stdout.
 
 
-### How to run Insider 
+### Insider usage example
+ 
 In this example, we will use Insider for detection of CRISPR-Cas9 off-target sites in the human genome. The data was generated using the Nano-OTS protocol presented in [this study](https://doi.org/10.1101/2020.02.09.940486).
  
-First, download the Insider perl code using the following command:
+First, download the Insider git repository using the following command:
 
    `git clone https://github.com/UppsalaGenomeCenter/insider.git`
 
-and the example SAM file [example.tar.gz](https://export.uppmax.uu.se/b2010015/files/insider/example.tar.gz).
+In the repository you will find both the executable file (insider.pl) and an example SAM file (Nano-OTS.example.minimap2.chr22.sam). To execute Insider, simply run the following command:
+    ./insider.pl -i Nano-OTS.example.minimap2.chr22.sam -o out.txt -ots
 
-Unpack the example file and execute the following command:
+The example SAM file contains reads for human chromosome 22, resulting from applying the Nano-OTS protocol for three gRNAs (ATXN10, MMP14 and NEK1) to DNA from the human cell line HEK293. The insider software identifies Cas9 cleavage sites for these gRNAs. For this example, the following results are obtained:
+
+chr22	11211032	11211032	5
+chr22	11215498	11215498	7
+chr22	16937226	16937226	20
+chr22	45689924	45689924	5
+chr22	45794862	45794862	51
+chr22	16937206	16937206	5
+chr22	47094773	47094773	8
+
+The three first columns 
 
 
-    ./insider.pl -i example.sam -o out.txt
 
-The example SAM file contains reads from a mouse neural stem cell line infected with RCAS-GFP control viruses ([Swartling et al.,2012](http://www.ncbi.nlm.nih.gov/pubmed/22624711)). Sequencing libraries were prepared by hybridization capture targeting the RCAS-GFP integration sites. The libraries were sequenced on an Ion Torrent PGM system (400bp read lengths). Reads were aligned to the mouse reference sequence (mm9) using the T-Map algorithm. 
-
-### Output format
-Insider reports the genomic coordinates for insertion sites.
-
-```
-chr13	41598641	41598649	101	83
-chr15	64142107	64142112	4	6
-```
-
-Each row corresponds to a predicted integration event. Columns 1,2 and 3 contains the range where in the prediction integration was detected. Columns 4 and 5 contains information on the number of left-end and right-end alignments for the integration event.
 
