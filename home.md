@@ -44,12 +44,12 @@ In the repository you will find both the executable file (insider.pl) and an exa
 The example SAM file contains reads for human chromosome 22, resulting from applying the Nano-OTS protocol for three gRNAs (ATXN10, MMP14 and NEK1) to DNA from the human cell line HEK293. The insider software identifies Cas9 cleavage sites for these gRNAs. For this example, the following results are obtained:
 
 `chr22	11211032	11211032	5`
-`chr22	11215498	11215498	7`
-`chr22	16937226	16937226	20`
-`chr22	45689924	45689924	5`
-`chr22	45794862	45794862	51`
-`chr22	16937206	16937206	5`
-`chr22	47094773	47094773	8`
+chr22	11215498	11215498	7`
+chr22	16937226	16937226	20`
+chr22	45689924	45689924	5<br>
+chr22	45794862	45794862	51<br>
+chr22	16937206	16937206	5<br>
+chr22	47094773	47094773	8`
 
 The three first columns 
 
