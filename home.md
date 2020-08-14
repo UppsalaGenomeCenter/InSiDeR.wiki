@@ -41,7 +41,7 @@ First, download the Insider git repository using the following command:
 In the repository you will find both the executable file and an example SAM file. 
 
 To execute Insider, simply run the following command:
-    ./insider.pl -i Nano-OTS.example.minimap2.chr22.sam -o out.txt -ots
+    `./insider.pl -i Nano-OTS.example.minimap2.chr22.sam -o out.txt -ots`
 
 The example SAM file contains reads for human chromosome 22, resulting from applying the Nano-OTS protocol for three gRNAs (ATXN10, MMP14 and NEK1) to DNA from the human cell line HEK293. The insider software identifies Cas9 cleavage sites for these gRNAs. For this example, the following results are obtained:
 
