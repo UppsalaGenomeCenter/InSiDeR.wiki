@@ -30,7 +30,8 @@
     --silent Do not print status to stdout.
 
 
-### Insider usage example: detection of CRISPR-Cas9 off-target sites in Nano-OTS sequencing data from [this study](https://doi.org/10.1101/2020.02.09.940486).
+### How to run Insider 
+In this example, we will use Insider for detection of CRISPR-Cas9 off-target sites in the human genome. The data was generated using the Nano-OTS protocol presented in [this study](https://doi.org/10.1101/2020.02.09.940486).
  
 First, download the Insider perl code using the following command:
 
